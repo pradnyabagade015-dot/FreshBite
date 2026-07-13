@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshBite Menu</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+
+    <div class="logo">🍕 FreshBite</div>
+
+    <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+    </ul>
+
+</nav>
+
+<!-- Menu -->
+<section class="foods">
+
+    <h2>Our Menu</h2>
+
+    <div class="food-container">
+
+        <!-- Pizza -->
+        <div class="food-card">
+
+            <img src="../Images/pizza.jpg" alt="Pizza">
+
+            <h3>🍕 Margherita Pizza</h3>
+
+            <p>Cheesy pizza with fresh vegetables.</p>
+
+            <h4>₹299</h4>
+
+            <button onclick="addToCart('Margherita Pizza',299)">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <!-- Burger -->
+        <div class="food-card">
+
+            <img src="../Images/burger.jpg" alt="Burger">
+
+            <h3>🍔 Chicken Burger</h3>
+
+            <p>Juicy chicken burger with cheese.</p>
+
+            <h4>₹199</h4>
+
+            <button onclick="addToCart('Chicken Burger',199)">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <!-- Fries -->
+        <div class="food-card">
+
+            <img src="../Images/fries.jpg" alt="Fries">
+
+            <h3>🍟 French Fries</h3>
+
+            <p>Crispy fries with tomato ketchup.</p>
+
+            <h4>₹149</h4>
+
+            <button onclick="addToCart('French Fries',149)">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <!-- Pasta -->
+        <div class="food-card">
+
+            <img src="../Images/pasta.jpg" alt="Pasta">
+
+            <h3>🍝 White Sauce Pasta</h3>
+
+            <p>Creamy white sauce pasta.</p>
+
+            <h4>₹249</h4>
+
+            <button onclick="addToCart('White Sauce Pasta',249)">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <!-- Sandwich -->
+        <div class="food-card">
+
+            <img src="../Images/sandwich.jpg" alt="Sandwich">
+
+            <h3>🥪 Veg Sandwich</h3>
+
+            <p>Grilled sandwich with fresh vegetables.</p>
+
+            <h4>₹129</h4>
+
+            <button onclick="addToCart('Veg Sandwich',129)">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <!-- Cold Coffee -->
+        <div class="food-card">
+
+            <img src="../Images/coffee.jpg" alt="Coffee">
+
+            <h3>☕ Cold Coffee</h3>
+
+            <p>Refreshing chilled coffee.</p>
+
+            <h4>₹99</h4>
+
+            <button onclick="addToCart('Cold Coffee',99)">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

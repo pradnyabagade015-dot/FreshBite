@@ -1,0 +1,76 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBite - Checkout</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body onload="loadCart()">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">🍕 FreshBite</div>
+
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- Checkout -->
+    <section class="checkout">
+
+        <h2>Checkout</h2>
+
+        <div class="checkout-box">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number">
+
+            <label>Delivery Address</label>
+            <textarea id="address" rows="4" placeholder="Enter delivery address"></textarea>
+
+            <label>Delivery Time</label>
+            <select>
+                <option>30 Minutes</option>
+                <option>45 Minutes</option>
+                <option>60 Minutes</option>
+            </select>
+
+            <label>Payment Method</label>
+            <select>
+                <option>Cash on Delivery</option>
+                <option>UPI</option>
+                <option>Credit Card</option>
+                <option>Debit Card</option>
+            </select>
+
+            <h3>Order Summary</h3>
+
+            <div id="cart-items"></div>
+
+            <h2 id="total">Total : ₹0</h2>
+
+            <button class="order-btn" onclick="placeOrder()">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

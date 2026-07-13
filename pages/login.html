@@ -1,0 +1,67 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBite - Login</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">🍕 FreshBite</div>
+
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="login">
+
+        <div class="login-box">
+
+            <h2>Login to FreshBite</h2>
+
+            <label>Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email">
+
+            <label>Password</label>
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password">
+
+            <button class="order-btn" onclick="loginUser()">
+                Login
+            </button>
+
+            <p style="text-align:center; margin-top:20px;">
+                Don't have an account?
+            </p>
+
+            <button class="order-btn"
+            onclick="window.location.href='register.html'">
+                Register
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
